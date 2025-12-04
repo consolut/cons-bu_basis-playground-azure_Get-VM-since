@@ -1,0 +1,1 @@
+To start the Script: .\Get-all-sever-since.ps1 -CsvPath '.\NeuVMs.csv'
